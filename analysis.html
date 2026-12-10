@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Показники економічної безпеки Північної Македонії у 2015–2024 роках за наданою таблицею.">
+  <title>Аналітика — Економічна безпека країни</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="На головну сторінку"><span class="brand-mark">ЕБ</span><span>Економічна безпека країни</span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Меню</button>
+    <nav id="main-nav" class="main-nav" aria-label="Головна навігація">
+      <a href="index.html">Про авторку</a>
+      <a class="active" aria-current="page" href="analysis.html">Аналітика</a>
+    </nav>
+  </header>
+  <main>
+    <section class="analysis-hero">
+      <p class="eyebrow">Аналітична сторінка · 2015–2024</p>
+      <h1>Економічна безпека<br><span>Північної Македонії</span></h1>
+      <p class="lead">Оцінка за даними та порогами з наданого файлу. Розрахунки й інтерпретації відокремлені від значень, наведених у таблиці.</p>
+      <div class="hero-meta"><span>10 років спостережень</span><span>9 індикаторів у файлі</span><span>1 показник без даних</span></div>
+    </section>
+    <section class="section" aria-labelledby="summary-title">
+      <div class="section-heading"><p class="eyebrow">Короткий підсумок</p><h2 id="summary-title">Що показують дані</h2></div>
+      <div class="summary-grid">
+        <article class="summary-card risk-card"><span class="card-index">01 / Зовнішня торгівля</span><h3>Експорт не покриває імпорт</h3><p>Середній коефіцієнт покриття за таблицею — <strong>0,79</strong>; більшість річних значень нижчі за поріг 0,85; у 2019 році було 0,89.</p></article>
+        <article class="summary-card caution-card"><span class="card-index">02 / Інновації</span><h3>Низька частка витрат на дослідження</h3><p>Середнє — <strong>0,383% ВВП</strong>. Воно нижче за 0,5%, але файл не визначає рівень нижче цього значення.</p></article>
+        <article class="summary-card positive-card"><span class="card-index">03 / Соціальна динаміка</span><h3>Смертність немовлят зменшувалася</h3><p>У 2015–2024 роках показник знизився для обох статей, хоча середні значення позначені у файлі як незадовільні.</p></article>
+      </div>
+    </section>
+    <section class="section chart-section" aria-labelledby="chart-title">
+      <div class="section-heading chart-heading"><div><p class="eyebrow">Динаміка</p><h2 id="chart-title">Показники за роками</h2></div><label class="select-label" for="metric-select">Оберіть показник<select id="metric-select"><option value="coverage">Покриття імпорту експортом</option><option value="trade">Експорт та імпорт, % ВВП</option><option value="life">Очікувана тривалість життя</option><option value="infant">Смертність немовлят</option><option value="rd">Витрати на дослідження, % ВВП</option><option value="inequality">Співвідношення доходів</option></select></label></div>
+      <div class="chart-card"><div class="chart-legend" id="chart-legend" aria-live="polite"></div><div class="chart-wrap"><canvas id="trend-chart" role="img" aria-label="Графік динаміки обраного показника за 2015–2024 роки"></canvas></div><div class="chart-years" aria-hidden="true"><span>2015</span><span>2017</span><span>2019</span><span>2021</span><span>2023</span><span>2024</span></div><p class="chart-note" id="chart-note">Порогове значення показано штриховою лінією, якщо воно наведене у файлі.</p></div>
+    </section>
+    <section class="section" aria-labelledby="indicators-title">
+      <div class="section-heading"><p class="eyebrow">Порівняння з порогами</p><h2 id="indicators-title">Ключові індикатори</h2><p class="section-intro">Значення середніх наведені з файлу. Для показника нерівності додатково показано середнє, обчислене з десяти річних значень.</p></div>
+      <div class="table-wrap"><table><thead><tr><th scope="col">Показник</th><th scope="col">Середнє / останнє значення</th><th scope="col">Поріг із файлу</th><th scope="col">Оцінка за файлом / примітка</th></tr></thead><tbody>
+        <tr><th scope="row">Урожайність зернових, центнерів з гектара</th><td>3&nbsp;463,39 · середнє</td><td>Абсолютно небезпечний інтервал: &gt;150</td><td><span class="status status-risk">Абсолютно небезпечний*</span></td></tr>
+        <tr><th scope="row">Тривалість життя жінок, років</th><td>77,56 · середнє</td><td>Задовільний інтервал: [77; 78)</td><td><span class="status status-good">Задовільний</span></td></tr>
+        <tr><th scope="row">Тривалість життя чоловіків, років</th><td>73,35 · середнє</td><td>Незадовільний інтервал: [70; 75)</td><td><span class="status status-caution">Незадовільний</span>; напрям тренду у файлі суперечить крайнім рокам</td></tr>
+        <tr><th scope="row">Смертність немовлят жіночої статі, на 1 000 народжених</th><td>5,63 · середнє</td><td>Незадовільний інтервал: [5; 7)</td><td><span class="status status-caution">Незадовільний</span>; щороку знижувалась</td></tr>
+        <tr><th scope="row">Смертність немовлят чоловічої статі, на 1 000 народжених</th><td>6,39 · середнє</td><td>Незадовільний інтервал: [5; 7)</td><td><span class="status status-caution">Незадовільний</span>; щороку знижувалась</td></tr>
+        <tr><th scope="row">Покриття імпорту експортом, разів</th><td>0,79 · середнє</td><td>Абсолютно небезпечний інтервал: (0; 0,85)</td><td><span class="status status-risk">Абсолютно небезпечний</span></td></tr>
+        <tr><th scope="row">Витрати на дослідження та розробки, % ВВП</th><td>0,383 · середнє</td><td>У файлі наведено критичний інтервал [0,5; 1)</td><td><span class="status status-caution">Потребує уточнення</span>; середнє нижче за межу інтервалу</td></tr>
+        <tr><th scope="row">Співвідношення доходів найбагатших і найбідніших 10%</th><td>22,32 у файлі; 16,45 за річними значеннями</td><td>Абсолютно небезпечний інтервал: &gt;7</td><td><span class="status status-risk">Абсолютно небезпечний</span>; обидва середні перевищують поріг</td></tr>
+        <tr><th scope="row">Борг центрального уряду, % ВВП</th><td>Дані відсутні</td><td>У файлі не наведено</td><td><span class="status status-missing">Оцінити неможливо</span></td></tr>
+      </tbody></table></div>
+      <p class="footnote">* Файл класифікує урожайність як абсолютно небезпечну за середнім 3&nbsp;463,39 та інтервалом понад 150. Одиницю та масштаб залишено такими, як записано у файлі; потребують перевірки.</p>
+    </section>
+    <section class="section trends-section" aria-labelledby="trends-title">
+      <div class="section-heading"><p class="eyebrow">Тенденції</p><h2 id="trends-title">Сприятливі й ризикові сигнали</h2></div>
+      <div class="two-columns">
+        <article class="trend-panel trend-positive"><h3><span aria-hidden="true">↗</span> Сприятливі</h3><ul><li>Покриття імпорту експортом зросло з 0,75 у 2015 році до 0,83 у 2024 році, але у 2019 році тимчасово перевищило поріг 0,85 (0,89), а у 2024 році становило 0,83.</li><li>Смертність немовлят знизилась із 9,1 до 2,3 для дівчат та з 10,5 до 2,6 для хлопців.</li><li>Тривалість життя жінок зросла з 77,4 до 78,86 року; чоловіків — з 73,5 до 74,48 року.</li><li>Співвідношення доходів у 2024 році (14,31) нижче за значення 2015 року (30,33), попри коливання протягом періоду.</li></ul></article>
+        <article class="trend-panel trend-risk"><h3><span aria-hidden="true">!</span> Ризики та слабкі місця</h3><ul><li>Імпорт перевищував експорт у кожному році; середній коефіцієнт покриття становив 0,79.</li><li>Витрати на дослідження та розробки знизилися з 0,444% до 0,374% ВВП і весь період були нижче 0,5%.</li><li>Співвідношення доходів найбагатших і найбідніших 10% перевищувало порогове значення 7 у кожному році.</li><li>Борг центрального уряду у файлі позначений як відсутній, тому фіскальну стійкість цим набором даних оцінити не можна.</li></ul></article>
+      </div>
+    </section>
+    <section class="section threats-section" aria-labelledby="threats-title">
+      <div class="section-heading"><p class="eyebrow">Аналітична інтерпретація</p><h2 id="threats-title">Можливі загрози економічній безпеці</h2><p class="section-intro">Це висновки, виведені лише з індикаторів у таблиці; файл не містить окремого переліку загроз.</p></div>
+      <div class="threat-list"><article><span>01</span><div><h3>Залежність від імпорту</h3><p>Тривале перевищення імпорту над експортом може посилювати вразливість до зовнішніх цінових та постачальних змін.</p></div></article><article><span>02</span><div><h3>Повільне оновлення виробництва</h3><p>Низькі витрати на дослідження та розробки можуть обмежувати технологічне оновлення й майбутнє зростання продуктивності.</p></div></article><article><span>03</span><div><h3>Висока нерівність доходів</h3><p>Значний розрив між верхнім і нижнім децилями може створювати соціальну напругу та нерівний доступ до економічних можливостей.</p></div></article><article><span>04</span><div><h3>Неповнота оцінки фіскальних ризиків</h3><p>Без значень державного боргу неможливо оцінити один із важливих аспектів стійкості державних фінансів.</p></div></article></div>
+    </section>
+    <section class="section conclusion-section" aria-labelledby="conclusion-title"><p class="eyebrow">Узагальнений висновок</p><h2 id="conclusion-title">Картина змішана, із помітними зовнішніми та структурними вразливостями</h2><p>За наведеними в таблиці порогами найбільш виразні ризики пов’язані з непокриттям імпорту експортом і високим співвідношенням доходів крайніх децилів. Витрати на дослідження низькі відносно зазначеної у файлі межі, але присвоєний у таблиці рівень не узгоджується з цим інтервалом. Соціальні показники мають позитивну динаміку за крайніми роками, хоча кілька середніх класифіковано як незадовільні. Висновок попередній: набір даних не містить показника державного боргу, а окремі підписи, одиниці та середні значення потребують звірки.</p></section>
+    <section class="section sources-section" aria-labelledby="sources-title"><div class="section-heading"><p class="eyebrow">Прозорість даних</p><h2 id="sources-title">Джерельні примітки</h2><p class="section-intro">Аналіз спирається на файл «Самойленко_Теорія.pdf.xlsx». Нижче наведені посилання на джерела, записані в його аркушах; для цієї сторінки вони не перевірялися окремо.</p></div><details><summary>Посилання з таблиці</summary><ul class="source-links"><li><a href="https://docs.google.com/spreadsheets/d/1pAvMGi5wVapyayiuG1hFqUxVK1beX2gs/edit?usp=sharing&amp;ouid=114999705933182701060&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Урожайність зернових</a></li><li><a href="https://docs.google.com/spreadsheets/d/1_YHXp8LD0uadbD5dH38zHkVsXjGHUWNY/edit?usp=sharing&amp;ouid=114999705933182701060&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Тривалість життя жінок</a></li><li><a href="https://docs.google.com/spreadsheets/d/1Oh_daWpANq_gAH72kNR46CliEO4oo6yD/edit?usp=sharing&amp;ouid=114999705933182701060&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Тривалість життя чоловіків</a></li><li><a href="https://docs.google.com/spreadsheets/d/1IPUl6aFNT2YjcpkrSKzbOOXEQM9S5GXb/edit?usp=sharing&amp;ouid=114999705933182701060&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Смертність немовлят жіночої статі</a></li><li><a href="https://docs.google.com/spreadsheets/d/1ZFCJqZztrz-eid5MeWwJfQV4Jgjc2vgg/edit?usp=sharing&amp;ouid=114999705933182701060&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Смертність немовлят чоловічої статі</a></li><li><a href="https://docs.google.com/spreadsheets/d/1lTsHLGAsCirHJzYwWUSCBbg5KdCQGf6U/edit?usp=sharing&amp;ouid=114999705933182701060&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Експорт товарів і послуг</a></li><li><a href="https://docs.google.com/spreadsheets/d/1eOEz__SbSHMmGmN4_o388zN54SDyD8mv/edit?usp=sharing&amp;ouid=114999705933182701060&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Імпорт товарів і послуг</a></li><li><a href="https://docs.google.com/spreadsheets/d/1So9zgHl3sk9obLFDmd12Ld4kQluKQX49/edit?usp=sharing&amp;ouid=114999705933182701060&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Витрати на дослідження і розробки</a></li><li><a href="https://docs.google.com/spreadsheets/d/1u2Hw7vzF8RD8QpFgpiSG9I-p8LH595p-/edit?usp=sharing&amp;ouid=114999705933182701060&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Доходи найбагатших 10%</a></li><li><a href="https://docs.google.com/spreadsheets/d/1kmjxrVKMhMwE8YTDxCZMSOnVTx9XMFor/edit?usp=sharing&amp;ouid=114999705933182701060&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Доходи найбідніших 10%</a></li><li><a href="https://docs.google.com/spreadsheets/d/116ZWrVi4xxpd8vQz1cK-HN387qPePFtC/edit?usp=sharing&amp;ouid=114999705933182701060&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener noreferrer">Борг центрального уряду</a></li></ul></details></section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark">ЕБ</span><span>Економічна безпека країни</span></a><a class="footer-link" href="index.html">Про авторку</a><span>Самойленко Поліна · 2026</span></footer>
+</body>
+</html>
+
+
